@@ -5,7 +5,7 @@ const services = [
   { Icon: ShieldCheck, title: 'Halal Employment Screening', description: 'We screen and verify opportunities to help you identify halal employment opportunities.' },
   { Icon: Network, title: 'Strategic Networking', description: 'We help you identify relevant HR professionals, recruiters, referrals and guide you on how to network strategically.' },
   { Icon: MessagesSquare, title: 'Personalised Outreach Messages', description: 'We prepare customised, ready-to-use outreach messages for relevant HR professionals, recruiters and regerrals.' },
-  { Icon: Compass, title: 'Career Preparation & Guidance', description: 'We help you build tailored ATS-friendly resumes, optimise your LinkedIn, Naukri and profiles, and provide personalised career guidance.' },
+  { Icon: Compass, title: 'Career Preparation & Guidance', description: 'We help you build tailored ATS-friendly resumes, optimise your LinkedIn, Naukri and other profiles, and provide personalised career guidance.' },
 ];
 export function Approach() {
   return <section id="approach" className="section services-section">
