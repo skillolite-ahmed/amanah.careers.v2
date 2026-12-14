@@ -12,7 +12,7 @@ export default function App() {
     <>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Navbar />
-      <main id="main-content" data-amanah-release="v2.1-action-kit">
+      <main id="main-content" data-amanah-release="v3-action-kit">
         <Hero />
         <Purpose />
         <Approach />
