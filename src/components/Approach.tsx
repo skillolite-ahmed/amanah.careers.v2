@@ -2,10 +2,10 @@ import { Search, ShieldCheck, Network, MessagesSquare, Compass, FileText, UserRo
 
 const services = [
   { Icon: Search, title: 'Personalised Opportunity Research', description: 'We help you find relevant opportunities aligned with your experience, skills and career goals.' },
-  { Icon: ShieldCheck, title: 'Halal Employment Screening', description: 'We screen companies and job responsibilities to help you identify halal employment opportunities.' },
-  { Icon: Network, title: 'Strategic Networking', description: 'We help you identify relevant HR professionals, hiring managers and recruiters, and guide you on how to network strategically.' },
-  { Icon: MessagesSquare, title: 'Personalised Outreach Messages', description: 'We prepare customised, ready-to-use outreach messages for relevant HR professionals, hiring managers and recruiters.' },
-  { Icon: Compass, title: 'Career Preparation & Guidance', description: 'We help you build tailored ATS-friendly resumes, optimise your LinkedIn and Naukri profiles, and provide personalised career guidance.' },
+  { Icon: ShieldCheck, title: 'Halal Employment Screening', description: 'We screen and verify opportunities to help you identify halal employment opportunities.' },
+  { Icon: Network, title: 'Strategic Networking', description: 'We help you identify relevant HR professionals, recruiters, referrals and guide you on how to network strategically.' },
+  { Icon: MessagesSquare, title: 'Personalised Outreach Messages', description: 'We prepare customised, ready-to-use outreach messages for relevant HR professionals, recruiters and regerrals.' },
+  { Icon: Compass, title: 'Career Preparation & Guidance', description: 'We help you build tailored ATS-friendly resumes, optimise your LinkedIn, Naukri and profiles, and provide personalised career guidance.' },
 ];
 export function Approach() {
   return <section id="approach" className="section services-section">
