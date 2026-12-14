@@ -4,11 +4,12 @@ import { opportunities } from './action-kit/sampleData';
 import './action-kit/action-kit.css';
 
 const tabs = [
-  { id: 'screening', title: 'Relevent Opportunities & Screening', description: 'Opportunities aligned with your values', Icon: ShieldCheck },
+  { id: 'screening', title: 'Relevant Opportunities & Screening', description: 'Opportunities aligned with your values', Icon: ShieldCheck },
   { id: 'resume', title: 'ATS-Friendly Resume', description: 'From original to professionally structured', Icon: FileText },
   { id: 'networking', title: 'Strategic Networking', description: 'Relevant people for relevant vacancies', Icon: Network },
   { id: 'outreach', title: 'Personalised Outreach Messages', description: 'Ready-to-use, role-specific messages', Icon: MessagesSquare },
 ] as const;
+
 type Tab = typeof tabs[number]['id'];
 const assets = '/action-kit/';
 
