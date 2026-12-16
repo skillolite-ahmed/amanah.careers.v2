@@ -67,7 +67,7 @@ function Vacancy({role,company,id}: Pick<typeof opportunities[number], 'role'|'c
   return <div className="ak-vacancy"><span className="ak-small-icon"><Building2 size={21} aria-hidden="true"/></span><div><span className="ak-overline">Vacancy {id}</span><h4>{role}</h4><p>{company}</p></div></div>;
 }
 function ScreeningPreview() {
-  return <div className="ak-scenes"><h3>Halal-screened opportunities.</h3>{opportunities.map(job=><article className="ak-screen-card ak-reveal" key={job.id}><Vacancy {...job}/><span className="ak-verified"><CheckCircle size={18} aria-hidden="true"/> Halal Verified</span></article>)}<p className="ak-caption">Illustrative screening outcomes, not religious certification.</p></div>;
+  return <div className="ak-scenes"><h3>Halal-screened opportunities.</h3>{opportunities.map(job=><article className="ak-screen-card ak-reveal" key={job.id}><Vacancy {...job}/><span className="ak-verified"><CheckCircle size={18} aria-hidden="true"/> Halal Verified</span></article>)};
 }
 function NetworkingPreview() {
   return <div className="ak-scenes"><h3>Relevant opportunities. Relevant people.</h3>{opportunities.map(job=><article className="ak-match" key={job.id}><Vacancy {...job}/><span className="ak-connector" aria-hidden="true"><ArrowRight size={21}/></span><div className="ak-recruiter ak-reveal"><span className="ak-small-icon"><UserRound size={20} aria-hidden="true"/></span><div><h4>{job.recruiter}</h4><p>{job.designation}</p></div></div></article>)}<p className="ak-caption">Illustrative contacts. Availability varies by opportunity.</p></div>;
