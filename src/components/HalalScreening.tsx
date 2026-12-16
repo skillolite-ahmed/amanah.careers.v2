@@ -61,12 +61,7 @@ export const HalalScreening: React.FC = () => (
         <p>Findings <span>·</span> Concerns <span>·</span> Clarifications</p>
       </div>
         
-      <aside className="screening-transparency">
-        <CircleHelp size={20} aria-hidden="true" />
-        <p>
-          <strong>Early-access transparency.</strong> Our team follows a structured research and verification process, consulting qualified Islamic advisors where specialised guidance or clarification is needed. Our research supports informed career decisions but does not constitute a fatwa or religious certification. Scholarly opinions may differ.
-        </p>
-      </aside>
+  
       </div>
     </section>
     <section className="action-kit-section" aria-label="Career-search Action Kit">
